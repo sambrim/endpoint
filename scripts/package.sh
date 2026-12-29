@@ -75,7 +75,7 @@ name=endpoint-$version
 tar --sort=name --mtime="@$SOURCE_DATE_EPOCH" --owner=0 --group=0 --numeric-owner \
     --transform "s,^,$name/," -cf - \
     .github .gitignore CHANGELOG.md CONTRIBUTING.md Cargo.lock Cargo.toml LICENSE README.md \
-    RELEASING.md SECURITY.md data docs scripts src |
+    SECURITY.md data docs scripts src |
     gzip -9n > "dist/$name.tar.gz"
 
 (cd dist && sha256sum -- * > SHA256SUMS)

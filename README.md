@@ -72,7 +72,7 @@ which you enter again after a restart.
     DOMAINS="example.com 1.1.1.1" cargo test -- --ignored --nocapture   # needs internet
 
 `scripts/package.sh` builds the `.deb`, source archive and checksums in `dist/`.
-It needs `dpkg-dev` and `python3`. See [RELEASING.md](RELEASING.md).
+It needs `dpkg-dev` and `python3`.
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
