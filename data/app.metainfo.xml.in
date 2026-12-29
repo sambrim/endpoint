@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@APP_ID@</id>
+  <name>Endpoint</name>
+  <summary>Look up domains and IP addresses</summary>
+  <metadata_license>0BSD</metadata_license>
+  <project_license>0BSD</project_license>
+  <developer id="@DEVELOPER_ID@">
+    <name>The Endpoint contributors</name>
+  </developer>
+  <url type="homepage">https://github.com/sambrim/endpoint</url>
+  <url type="bugtracker">https://github.com/sambrim/endpoint/issues</url>
+  <url type="vcs-browser">https://github.com/sambrim/endpoint</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The results for a domain</caption>
+      <image>https://raw.githubusercontent.com/sambrim/endpoint/main/docs/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <description>
+    <p>
+      Endpoint shows what is publicly known about a domain or an IP address, in one window.
+    </p>
+    <ul>
+      <li>DNS records: addresses, nameservers, mail servers, TXT, SPF, DMARC, CNAME, SOA and CAA</li>
+      <li>Domain registration and IP address owners</li>
+      <li>HTTPS certificates, with expiry dates and problems</li>
+      <li>Known content delivery networks, such as Cloudflare</li>
+      <li>Optional HTTP, HTTPS or SOCKS5 proxy for every lookup</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <provides>
+    <binary>endpoint</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-29">
+      <description>
+        <p>First public release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

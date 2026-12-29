@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Endpoint
+GenericName=Domain and IP Lookup
+Comment=Look up DNS, registration, certificates and owners of domains and IP addresses
+Exec=endpoint
+Icon=@APP_ID@
+Terminal=false
+Categories=Network;GTK;
+Keywords=dns;domain;ip;whois;rdap;certificate;nameserver;cdn;asn;
+StartupNotify=true

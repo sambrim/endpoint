@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work, or a result is wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Reports are public. Leave out domains, IP addresses and proxy details
+        that you want to keep private. For security problems, see SECURITY.md.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: "1. Add example.com\n2. …"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Endpoint version
+      description: Shown by `endpoint --version` and in the About window
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Linux distribution and version
+    validations:
+      required: true
+  - type: dropdown
+    id: proxy
+    attributes:
+      label: Proxy
+      options: ["Off", "HTTP", "HTTPS", "SOCKS5"]
+    validations:
+      required: true
